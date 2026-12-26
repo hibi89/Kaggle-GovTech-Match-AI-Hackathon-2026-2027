@@ -1,21 +1,29 @@
-# GovTech Match AI Hackathon · 2026–2027
+# CITYFIT · One report over
 
-**RIL · supported by Google.org · hosted on Kaggle · SOVIA CITYFIT**
+**GovTech Match AI Hackathon 2026–2027** · RIL · Kaggle · IL LABS
 
-What is the smallest realistic change that would make a solution usable by this city?
+Can a municipality take 201 reports into a free pilot that covers 200?
 
-[Final blueprint](DESIGN.md) · [한국어 최종 설계](DESIGN.ko.md) · [Official event](https://www.kaggle.com/competitions/gov-tech-match-ai-hackaton/overview)
+[Run the notebook](CITYFIT.ipynb) · [Writeup](WRITEUP.md) · [Design](DESIGN.md) · [한국어](DESIGN.ko.md) · [Competition](https://www.kaggle.com/competitions/gov-tech-match-ai-hackaton/overview)
 
-| Milestone | Status |
-|---|---|
-| Design | v1.0 · 2026-12-26 |
-| Implementation and evidence | Planned |
-| Submission | Pending · deadline 2027-02-01 08:59 KST |
+## Try it on Kaggle
 
-### First demonstration
+Import CITYFIT.ipynb in a private competition notebook, attach the official data and enable Internet. Use CPU, Run All, then edit the last cell's controls in a live session. Enter only public, non-personal requirements. If widgets are unavailable in a static viewer, open an editable copy and run it. The three static example outputs remain readable in a saved run.
 
-Run the same road-repair routing query for cities with coordinates versus addresses only. Demonstrate geocoding as an unlock only if the actual sources support it. Include a third no-fit query.
+1. Ask for photo reports of potholes via WhatsApp. Keep Argentina, a free trial and 200 reports. Expand Reports / pilot.
+2. Change only 200 to 201. The extra report needs a separate route. No applicant is automatically selected.
+3. Switch off policy permission. A smaller pilot cannot cure a legal hold.
+4. Try an unrelated topic. For non-reporting projects set volume to 0 and uncheck WhatsApp. Ask in Spanish for strongest lexical coverage.
 
-IL LABS · Independent project concept. All examples are proposed test cases. No measured results or sponsor endorsement are claimed.
+## Reproduce locally
 
-The in-house ML engine and IL LABS Quality Engine (QE) are excluded from development, verification and delivery. Keep project-specific tests and required competition technology. Run the open model on Kaggle and retain keyless web search. Change one budget or infrastructure constraint and check the revised shortlist against the cited sources.
+Python 3.11. Save the original competition ZIP as ~/Downloads/gov-tech-match-ai-hackaton.zip under your own access rights. Set CITY to a writable cache directory outside the repository. Then run:
+
+    python -m pip install -r requirements.txt
+    python build.py
+    python verify.py
+    jupyter notebook CITYFIT.ipynb
+
+The notebook embeds the engine and controls. After changing either source file, rebuild before upload. No API credentials or private IL LABS services are needed. Regression checks target the 352-record competition snapshot documented in the writeup. Review changed source claims before updating expectations.
+
+Code under Apache-2.0. Writeup under CC BY 4.0. The RIL data, publisher text and model assets retain their own terms and are excluded from this repository. No endorsement or procurement decision is implied.

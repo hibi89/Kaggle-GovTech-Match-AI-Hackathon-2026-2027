@@ -18,7 +18,7 @@ Keep fixed budget and legal constraints locked. Unknown features or prices requi
 
 ## Interactive proof
 
-Run the same road-repair routing query for cities with coordinates versus addresses only. Demonstrate geocoding as an unlock only if the actual sources support it. Include a third no-fit query.
+Ask for pothole reports with photos via WhatsApp. Change the free pilot workload from 200 to 201 reports. Inspect the published cap in the directory and the alternative workflow. Then test an unrelated lunar query.
 
 ## Evaluation plan
 
@@ -32,6 +32,6 @@ Public Run All notebook with explanations before code cells and an interactive l
 
 ## Scope
 
-This design baseline contains no implementation, live credentials, third-party datasets or benchmark results. Verify current event rules and asset permissions before release.
+See [implementation](CITYFIT.ipynb), [methods and limitations](WRITEUP.md) and [checks](verify.py). The city profile is editable. Publisher evidence is advisory. Missing terms stay unknown.
 
 The in-house ML engine and IL LABS Quality Engine (QE) are excluded from development, verification and delivery. Keep project-specific tests and required competition technology. Run the open model on Kaggle and retain keyless web search. Change one budget or infrastructure constraint and check the revised shortlist against the cited sources.
