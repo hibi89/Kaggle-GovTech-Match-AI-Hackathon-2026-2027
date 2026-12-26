@@ -6,7 +6,7 @@
 
 ## Design inputs
 
-RuleLens evidence checks, Lab 20–21 organizational constraints and risk budgets, ML ranking and QE city variations. These are design references. The public deliverable must run independently of private services and unpublished code.
+RuleLens evidence checks, Lab 20–21 organizational constraints and risk budgets, explicit constraint ordering and QE city variations. These are design references. The public deliverable must run independently of private services and unpublished code.
 
 ## New capability and processing sequence
 
