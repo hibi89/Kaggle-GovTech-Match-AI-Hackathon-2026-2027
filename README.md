@@ -17,3 +17,5 @@ What is the smallest realistic change that would make a solution usable by this 
 Run the same road-repair routing query for cities with coordinates versus addresses only. Demonstrate geocoding as an unlock only if the actual sources support it. Include a third no-fit query.
 
 IL LABS · Independent project concept. All examples are proposed test cases. No measured results or sponsor endorsement are claimed.
+
+The in-house ML engine and IL LABS Quality Engine (QE) are excluded from development, verification and delivery. Keep project-specific tests and required competition technology. Run the open model on Kaggle and retain keyless web search. Change one budget or infrastructure constraint and check the revised shortlist against the cited sources.

@@ -6,7 +6,7 @@
 
 ## Design inputs
 
-RuleLens evidence checks, Lab 20–21 organizational constraints and risk budgets, explicit constraint ordering and QE city variations. These are design references. The public deliverable must run independently of private services and unpublished code.
+RuleLens evidence checks, Lab 20–21 organizational constraints and risk budgets, explicit constraint ordering and one-variable city comparisons. These are design references. The public deliverable must run independently of private services and unpublished code.
 
 ## New capability and processing sequence
 
@@ -33,3 +33,5 @@ Public Run All notebook with explanations before code cells and an interactive l
 ## Scope
 
 This design baseline contains no implementation, live credentials, third-party datasets or benchmark results. Verify current event rules and asset permissions before release.
+
+The in-house ML engine and IL LABS Quality Engine (QE) are excluded from development, verification and delivery. Keep project-specific tests and required competition technology. Run the open model on Kaggle and retain keyless web search. Change one budget or infrastructure constraint and check the revised shortlist against the cited sources.
